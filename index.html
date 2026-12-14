@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="크리에이터를 위한 촬영·녹음 공간 대여 및 맞춤 세트 제작 서비스">
+    <title>마주한칸</title>
+    <!-- CSS, JS 파일은 구현 단계에서 연결 -->
+</head>
+<body>
+    <header class="header header--home">
+        <!-- 01. 히어로: 추후 Swiper 슬라이드로 변경 -->
+        <section class="hero" id="home">
+            <div class="hero-brand">
+                <h1><a href="index.html" class="logo">마주한칸</a></h1>
+            </div>
+            <div class="hero-image">대표 공간 이미지</div>
+            <div class="hero-content">
+                <p>당신의 이야기가 공간을 만나는 순간.</p>
+            </div>
+        </section>
+
+        <!-- 공통 헤더: Sticky GNB와 버튼 동작은 추후 구현 -->
+        <div class="header-bar">
+            <div class="container header-inner">
+                <a href="index.html" class="logo">마주한칸</a>
+                <nav class="gnb" id="gnb" aria-label="주 메뉴">
+                    <ul class="nav-list">
+                        <li><a href="index.html">홈</a></li>
+                        <li><a href="#spaces">공간</a></li>
+                        <li><a href="#custom">맞춤 세트</a></li>
+                        <li><a href="contact.html">문의하기</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button type="button" class="theme-btn" aria-pressed="false">다크모드</button>
+                    <button type="button" class="menu-btn" aria-controls="gnb" aria-expanded="false">메뉴</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- 02. 공간 목록: PC 3열 / 태블릿·모바일 가로 스크롤 예정 -->
+        <section class="collection" id="spaces">
+            <div class="container">
+                <h2>이야기에 맞는 공간</h2>
+                <ul class="studio-list">
+                    <li class="studio-card"><a href="#solo-room">Solo Room</a></li>
+                    <li class="studio-card"><a href="#talk-room">Talk Room</a></li>
+                    <li class="studio-card"><a href="#creative-room">Creative Room</a></li>
+                </ul>
+                <!-- 공간별 미리보기 이미지 추가 예정 -->
+                <a href="#solo-room" class="scroll-link">공간 상세 보기 ↓</a>
+            </div>
+        </section>
+
+        <!-- 03. Solo Room -->
+        <section class="studio" id="solo-room">
+            <div class="container studio-inner">
+                <div class="studio-visual">공간 렌더링 이미지</div>
+                <div class="studio-content">
+                    <h2>Solo Room</h2>
+                    <p>1인 크리에이터를 위한 촬영 및 녹음 공간.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04. Talk Room: PC·태블릿에서 교차 배치 예정 -->
+        <section class="studio studio--reverse" id="talk-room">
+            <div class="container studio-inner">
+                <div class="studio-visual">공간 렌더링 이미지</div>
+                <div class="studio-content">
+                    <h2>Talk Room</h2>
+                    <p>인터뷰 및 팟캐스트를 위한 공간.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05. Creative Room -->
+        <section class="studio" id="creative-room">
+            <div class="container studio-inner">
+                <div class="studio-visual">공간 렌더링 이미지</div>
+                <div class="studio-content">
+                    <h2>Creative Room</h2>
+                    <p>브랜드 콘텐츠 및 맞춤 연출을 위한 촬영 공간.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06. 맞춤 세트 제작: 세부 서비스 내용 추후 추가 -->
+        <section class="custom-set" id="custom">
+            <div class="container">
+                <h2>맞춤 세트 제작</h2>
+                <ul class="custom-services">
+                    <li>세트 스타일링</li>
+                    <li>맞춤 세트 제작</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 07. 문의하기 -->
+        <section class="contact-cta" id="contact">
+            <div class="container cta-inner">
+                <h2>이용 문의</h2>
+                <a href="contact.html" class="btn">문의하기</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="logo">마주한칸</a>
+            <p>&copy; 2026 마주한칸.</p>
+        </div>
+    </footer>
+</body>
+</html>
