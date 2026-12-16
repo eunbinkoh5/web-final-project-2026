@@ -18,7 +18,7 @@
     --gutter: 80px;
     --section-space: 100px;
     --gap: 24px;
-    --hero-height: 76vh;
+    --hero-height: max(76vh, 420px);
     --header-height: 72px;
 }
 
