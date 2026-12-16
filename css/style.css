@@ -412,9 +412,12 @@ body.dark .logo-dark {
     border-color: var(--text);
 }
 
-.theme-btn:hover {
-    background-color: var(--bg);
-    color: var(--text);
+/* 마우스 hover를 지원하는 환경에서만 적용 */
+@media (hover: hover) {
+    .theme-btn:hover {
+        background-color: var(--bg);
+        color: var(--text);
+    }
 }
 
 /* 햄버거 메뉴 hover */
