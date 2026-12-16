@@ -456,18 +456,13 @@ body.dark .logo-dark {
 
 /* 공간 미리보기 이미지 영역 */
 .studio-thumb {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
+    display: block;
     width: 100%;
+    height: auto;
     aspect-ratio: 4 / 3;
 
-    background-color: var(--surface);
     border: 1px solid var(--border);
     border-radius: 4px;
-
-    color: var(--muted);
 }
 
 /* 공간 이름 */
