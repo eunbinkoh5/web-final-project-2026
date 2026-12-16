@@ -15,6 +15,8 @@
     --gutter: 80px;
     --section-space: 100px;
     --gap: 24px;
+    --hero-height: 70vh;
+    --header-height: 72px;
 }
 
 /* 다크모드 색상 */
@@ -37,6 +39,10 @@ body {
     font-family: system-ui, -apple-system, "Malgun Gothic", sans-serif;
     font-size: 16px;
     line-height: 1.6;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 h1,
@@ -70,6 +76,10 @@ textarea:focus {
 
 
 /* 3. 공통 레이아웃 */
+
+.main {
+    flex: 1;
+}
 
 .container {
     width: calc(100% - var(--gutter) - var(--gutter));
@@ -154,5 +164,191 @@ textarea:focus {
 
     .logo {
         font-size: 20px;
+    }
+}
+
+
+
+/* 6. 공통 헤더 및 GNB */
+
+/* 헤더 상단 고정 */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    flex-shrink: 0;
+}
+
+/* 메인 페이지에서는 히어로가 지나간 후 GNB 고정 */
+.header--home {
+    top: calc(0px - var(--hero-height));
+}
+
+/* 히어로 기본 레이아웃 */
+.hero {
+    height: var(--hero-height);
+    background-color: var(--surface);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap);
+
+    text-align: center;
+    padding: 20px;
+}
+
+/* GNB 배경 및 구분선 */
+.header-bar {
+    background-color: var(--bg);
+    border-bottom: 1px solid var(--border);
+}
+
+/* 헤더 내부 가로 정렬 */
+.header-inner {
+    min-height: var(--header-height);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--gap);
+}
+
+.header-inner > .logo {
+    white-space: nowrap;
+}
+
+/* 내비게이션 영역 */
+.gnb {
+    flex: 1;
+}
+
+/* 메뉴 목록 */
+.nav-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+/* 메뉴 링크 */
+.nav-list a {
+    display: block;
+    padding: 8px 0;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+/* 메뉴 hover 및 현재 페이지 */
+.nav-list a:hover,
+.nav-list a[aria-current="page"] {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* 헤더 기능 버튼 영역 */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* 다크모드 및 햄버거 버튼 */
+.theme-btn,
+.menu-btn {
+    padding: 8px 12px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 14px;
+    white-space: nowrap;
+    transition: background-color 0.3s;
+}
+
+.theme-btn:hover,
+.menu-btn:hover {
+    background-color: var(--surface);
+}
+
+/* 햄버거 메뉴는 반응형 메뉴 구현 단계에서 표시 */
+.menu-btn {
+    display: none;
+}
+
+/* 앵커 이동 시 고정 헤더 영역 확보 */
+.main > section[id] {
+    scroll-margin-top: calc(var(--header-height) + 20px);
+}
+
+
+/* 7. 공통 푸터 */
+
+.footer {
+    padding: 32px 0;
+    background-color: var(--surface);
+    border-top: 1px solid var(--border);
+    flex-shrink: 0;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--gap);
+}
+
+.footer p {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+
+/* 8. 헤더 및 푸터 반응형 설정 */
+
+/* 태블릿 */
+@media (max-width: 1439px) {
+    .nav-list {
+        gap: 20px;
+    }
+}
+
+/* 모바일 */
+@media (max-width: 767px) {
+    :root {
+        --hero-height: 55vh;
+        --header-height: 112px;
+    }
+
+    .header-inner {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 12px 0;
+    }
+
+    .gnb {
+        flex: 0 0 100%;
+        order: 3;
+    }
+
+    .nav-list {
+        gap: 16px;
+    }
+
+    .nav-list a {
+        font-size: 14px;
+    }
+
+    .footer {
+        padding: 24px 0;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
     }
 }
