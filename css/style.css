@@ -376,7 +376,7 @@ body.dark .logo-dark {
     gap: 12px;
 }
 
-/* 다크모드 및 햄버거 버튼 */
+/* 다크모드 및 햄버거 버튼 공통 스타일 */
 .theme-btn,
 .menu-btn {
     padding: 8px 12px;
@@ -386,10 +386,22 @@ body.dark .logo-dark {
     color: var(--text);
     font-size: 14px;
     white-space: nowrap;
-    transition: background-color 0.3s;
+    transition: background-color 0.3s, color 0.3s;
 }
 
-.theme-btn:hover,
+/* 다크모드 전환 버튼 */
+.theme-btn {
+    background-color: var(--text);
+    color: var(--bg);
+    border-color: var(--text);
+}
+
+.theme-btn:hover {
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+/* 햄버거 메뉴 hover */
 .menu-btn:hover {
     background-color: var(--surface);
 }
