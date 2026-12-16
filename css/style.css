@@ -36,6 +36,18 @@ body.dark {
 
 /* 2. 기본 스타일 */
 
+/* 앵커 링크 부드러운 스크롤 */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 시스템의 동작 줄이기 설정 반영 */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
 body {
     background-color: var(--bg);
     color: var(--text);
@@ -305,6 +317,13 @@ body.dark .logo-dark {
     font-weight: 500;
 }
 
+/* 히어로 서비스 소개 */
+.hero-content .hero-description {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
 /* 히어로 로고 포커스 */
 .hero-brand .logo:focus {
     outline-color: #FFFFFF;
@@ -491,7 +510,12 @@ body.dark .logo-dark {
 /* 모바일 */
 @media (max-width: 767px) {
     :root {
-        --hero-height: 60vh;
+        --hero-height: max(60vh, 360px);
+    }
+
+    /* 히어로 하단 이동 요소 공간 확보 */
+    .hero {
+        padding: 20px 48px 90px;
     }
 
     .header-inner {
@@ -569,6 +593,11 @@ body.dark .logo-dark {
 
     .hero-content p {
         font-size: 16px;
+    }
+
+    .hero-content .hero-description {
+        margin-top: 8px;
+        font-size: 12px;
     }
 }
 
@@ -812,6 +841,8 @@ body.dark .logo-dark {
 
     .studio-list {
         overflow-x: auto;
+        scrollbar-width: thin;
+        scrollbar-color: var(--muted) var(--surface);
     }
 
     .studio-card {
