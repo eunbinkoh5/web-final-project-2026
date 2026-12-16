@@ -505,18 +505,18 @@ body.dark .logo-dark {
 
 /* 공간 렌더링 이미지 영역 */
 .studio-visual {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
     aspect-ratio: 4 / 3;
 
     background-color: var(--surface);
     border: 1px solid var(--border);
     border-radius: 4px;
+    overflow: hidden;
+}
 
-    color: var(--muted);
-    text-align: center;
+.studio-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 /* 공간 소개 텍스트 */
