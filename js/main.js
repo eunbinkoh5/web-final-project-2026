@@ -31,3 +31,24 @@ menuBtn.addEventListener('click', toggleMenu);
 menuLinks.forEach(function (link) {
     link.addEventListener('click', closeMenu);
 });
+
+
+/* 2. 다크모드 */
+
+// 요소 선택
+const themeBtn = document.querySelector('.theme-btn');
+const body = document.querySelector('body');
+
+// 테마 전환
+function toggleTheme() {
+    body.classList.toggle('dark');
+
+    if (body.classList.contains('dark')) {
+        themeBtn.textContent = '라이트모드';
+    } else {
+        themeBtn.textContent = '다크모드';
+    }
+}
+
+// 테마 버튼 클릭
+themeBtn.addEventListener('click', toggleTheme);
