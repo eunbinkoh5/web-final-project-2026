@@ -56,7 +56,7 @@ function validateForm() {
         messageField.classList.remove('error');
     }
 
-    // 모든 입력값이 유효하면 성공 모달 표시
+    // 모든 입력값이 유효하면 성공 모달 표시 및 입력값 초기화
     if (isValid === true) {
         openModal();
 

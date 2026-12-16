@@ -151,6 +151,31 @@ body.dark .logo-dark {
     opacity: 0.5;
 }
 
+/* 공통 섹션 이동 버튼 */
+.hero-scroll,
+.scroll-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* 아래 방향 꺾쇠 아이콘 */
+.hero-scroll::after,
+.scroll-link::after {
+    content: "";
+    width: 14px;
+    height: 14px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-3px) rotate(45deg);
+}
+
 
 /* 5. 반응형 공통 설정 */
 
@@ -293,16 +318,7 @@ body.dark .logo-dark {
     transform: translateX(-50%);
     z-index: 3;
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-
     color: #FFFFFF;
-    transition: background-color 0.3s, color 0.3s;
 }
 
 .hero-scroll:hover {
@@ -620,33 +636,13 @@ body.dark .logo-dark {
 
 /* 다음 섹션 이동 버튼 */
 .scroll-link {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    width: 44px;
-    height: 44px;
     margin: 24px auto 0;
-    border-radius: 50%;
-
     color: var(--accent);
-    transition: background-color 0.3s, color 0.3s;
 }
 
 .scroll-link:hover {
     background-color: var(--accent);
     color: var(--on-accent);
-}
-
-/* 아래 방향 꺾쇠 아이콘 */
-.hero-scroll::after,
-.scroll-link::after {
-    content: "";
-    width: 14px;
-    height: 14px;
-    border-right: 2px solid currentColor;
-    border-bottom: 2px solid currentColor;
-    transform: translateY(-3px) rotate(45deg);
 }
 
 /* 9-2. 공간 상세 소개 (Studio Showcase) */
