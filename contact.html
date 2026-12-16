@@ -12,6 +12,7 @@
     <link rel="icon" type="image/svg+xml" href="images/brand/favicon.svg">
     <!-- JS -->
     <script src="js/main.js" defer></script>
+    <script src="js/contact.js" defer></script>
 </head>
 <body>
     <header class="header">
@@ -54,17 +55,17 @@
                     <p>이 페이지는 가상 브랜드의 문의 양식이며 실제 문의는 전송되지 않습니다.</p>
                 </div>
 
-                <!-- 필수 입력 검사와 오류 메시지 표시는 추후 JS로 구현 -->
+                <!-- 문의하기 폼 - 필수 입력 검사, 오류 내용 표시 -->
                 <form class="contact-form" id="contact-form">
                     <p class="form-guide">* 표시는 필수 입력 항목입니다.</p>
 
-                    <div class="field">
+                    <div class="field" id="name-field">
                         <label for="name">이름 *</label>
                         <input type="text" id="name" name="name" placeholder="이름을 입력해주세요." autocomplete="name" required aria-describedby="name-error">
                         <p class="msg" id="name-error">이름을 입력해주세요.</p>
                     </div>
 
-                    <div class="field">
+                    <div class="field" id="email-field">
                         <label for="email">이메일 *</label>
                         <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email" required aria-describedby="email-error">
                         <p class="msg" id="email-error">올바른 이메일 주소를 입력해주세요.</p>
@@ -83,23 +84,23 @@
                         </select>
                     </div>
 
-                    <div class="field">
+                    <div class="field" id="message-field">
                         <label for="message">문의 내용 *</label>
                         <textarea id="message" name="message" rows="6" placeholder="희망하는 콘텐츠 유형, 촬영 환경 또는 연출 방향을 작성해주세요." required aria-describedby="message-error"></textarea>
                         <p class="msg" id="message-error">문의 내용을 입력해주세요.</p>
                     </div>
 
-                    <!-- 실제 전송을 방지하기 위해 검증 기능 구현 전까지 비활성화 -->
-                    <button type="submit" class="btn submit-btn" disabled>문의하기</button>
+                    <!-- 문의하기 버튼 -->
+                    <button type="button" class="btn submit-btn">문의하기</button>
                 </form>
             </div>
         </section>
 
-        <!-- 검증 성공 시 JS로 모달 열기·닫기 구현 예정 -->
+        <!-- 검증 성공 시 JS로 모달 열기·닫기 -->
         <div class="modal" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-description">
             <div class="modal-content">
                 <h2 id="modal-title">문의가 완료되었습니다.</h2>
-                <p id="modal-description">입력하신 내용의 검증이 완료되었습니다. 실제 문의는 전송되지 않습니다.</p>
+                <p id="modal-description">입력하신 내용의 검증이 완료되었습니다.<br>(실제 문의는 전송되지 않습니다.)</p>
                 <button type="button" class="btn modal-close">닫기</button>
             </div>
         </div>
