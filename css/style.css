@@ -18,7 +18,7 @@
     --gutter: 80px;
     --section-space: 100px;
     --gap: 24px;
-    --hero-height: 70vh;
+    --hero-height: 76vh;
     --header-height: 72px;
 }
 
@@ -192,7 +192,6 @@ body.dark .logo-dark {
 }
 
 
-
 /* 6. 공통 헤더 및 GNB */
 
 /* 헤더 상단 고정 */
@@ -286,6 +285,40 @@ body.dark .logo-dark {
     outline-color: #FFFFFF;
 }
 
+/* 히어로 하단 이동 버튼 */
+.hero-scroll {
+    position: absolute;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+
+    color: #FFFFFF;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.hero-scroll:hover {
+    background-color: #FFFFFF;
+    color: #30352E;
+}
+
+.hero-scroll:focus {
+    outline-color: #FFFFFF;
+}
+
+/* 페이지네이션과 하단 이동 버튼 간격 확보 */
+.hero .swiper-pagination {
+    bottom: 64px;
+}
+
 /* GNB 배경 및 구분선 */
 .header-bar {
     background-color: var(--bg);
@@ -368,7 +401,7 @@ body.dark .logo-dark {
 
 /* 앵커 이동 시 고정 헤더 영역 확보 */
 .main > section[id] {
-    scroll-margin-top: calc(var(--header-height) + 20px);
+    scroll-margin-top: calc(var(--header-height) + 1px);
 }
 
 
@@ -406,7 +439,7 @@ body.dark .logo-dark {
 /* 모바일 */
 @media (max-width: 767px) {
     :root {
-        --hero-height: 55vh;
+        --hero-height: 60vh;
     }
 
     .header-inner {
@@ -487,12 +520,20 @@ body.dark .logo-dark {
 
 /* 9-1. 공간 미리보기 (Studio Collection) */
 
+.main > .collection {
+    padding: 40px 0;
+}
+
 .collection {
     text-align: center;
 }
 
+.collection .container {
+    max-width: 1000px;
+}
+
 .collection h2 {
-    margin-bottom: 32px;
+    margin-bottom: 24px;
 }
 
 /* 공간 카드 목록 */
@@ -535,24 +576,40 @@ body.dark .logo-dark {
 /* 공간 이름 */
 .studio-name {
     display: block;
-    margin-top: 16px;
-    font-size: 24px;
+    margin-top: 12px;
+    font-size: 22px;
     font-weight: 600;
 }
 
-/* 공간 상세 보기 링크 */
+/* 다음 섹션 이동 버튼 */
 .scroll-link {
-    display: inline-block;
-    margin-top: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
-    font-size: 14px;
-    color: var(--muted);
+    width: 44px;
+    height: 44px;
+    margin: 24px auto 0;
+    border-radius: 50%;
 
-    transition: color 0.3s;
+    color: var(--accent);
+    transition: background-color 0.3s, color 0.3s;
 }
 
 .scroll-link:hover {
-    color: var(--accent);
+    background-color: var(--accent);
+    color: var(--on-accent);
+}
+
+/* 아래 방향 꺾쇠 아이콘 */
+.hero-scroll::after,
+.scroll-link::after {
+    content: "";
+    width: 14px;
+    height: 14px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-3px) rotate(45deg);
 }
 
 /* 9-2. 공간 상세 소개 (Studio Showcase) */
@@ -704,8 +761,20 @@ body.dark .logo-dark {
 
 /* 태블릿: 768px ~ 1439px */
 @media (max-width: 1439px) {
+    /* 공간 목록 기존 크기 및 여백 유지 */
+    .main > .collection {
+        padding: var(--section-space) 0;
+    }
+
+    .collection .container {
+        max-width: var(--container-width);
+    }
+
+    .collection h2 {
+        margin-bottom: 32px;
+    }
+
     .studio-list {
-        flex-wrap: nowrap;
         overflow-x: auto;
     }
 
@@ -714,7 +783,7 @@ body.dark .logo-dark {
     }
 
     .studio-name {
-        font-size: 22px;
+        margin-top: 16px;
     }
 
     .studio-inner {
@@ -739,10 +808,6 @@ body.dark .logo-dark {
     .studio-name {
         margin-top: 12px;
         font-size: 20px;
-    }
-
-    .scroll-link {
-        margin-top: 24px;
     }
 
     /* 공간 상세 소개 세로 배치 */
