@@ -381,3 +381,128 @@ body.dark .logo-dark {
         width: 240px;
     }
 }
+
+
+/* 9. 메인 페이지 콘텐츠 스타일 */
+
+/* 9-1. 공간 미리보기 (Studio Collection) */
+
+.collection {
+    text-align: center;
+}
+
+.collection h2 {
+    margin-bottom: 32px;
+}
+
+/* 공간 카드 목록 */
+.studio-list {
+    display: flex;
+    gap: var(--gap);
+}
+
+/* 개별 공간 카드 */
+.studio-card {
+    flex: 1;
+    min-width: 0;
+}
+
+.studio-card a {
+    display: block;
+    transition: color 0.3s;
+}
+
+.studio-card a:hover {
+    color: var(--accent);
+}
+
+/* 가로 스크롤 영역에서 포커스 테두리 잘림 방지 */
+.studio-card a:focus {
+    outline-offset: -3px;
+}
+
+/* 공간 미리보기 이미지 영역 */
+.studio-thumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+
+    color: var(--muted);
+}
+
+/* 공간 이름 */
+.studio-name {
+    display: block;
+    margin-top: 16px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* 공간 상세 보기 링크 */
+.scroll-link {
+    display: inline-block;
+    margin-top: 32px;
+
+    font-size: 14px;
+    color: var(--muted);
+
+    transition: color 0.3s;
+}
+
+.scroll-link:hover {
+    color: var(--accent);
+}
+
+/* 9-2. 공간 상세 소개 (Studio Showcase) */
+
+
+/* 9-3. 맞춤 세트 제작 (Custom Set Design) */
+
+
+/* 9-4. 문의하기 유도 영역 (Contact CTA) */
+
+
+/* 10. 메인 페이지 반응형 설정 */
+
+/* 태블릿: 768px ~ 1439px */
+@media (max-width: 1439px) {
+    .studio-list {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+    }
+
+    .studio-card {
+        flex: 0 0 44.5%;
+    }
+
+    .studio-name {
+        font-size: 22px;
+    }
+}
+
+/* 모바일: 767px 이하 */
+@media (max-width: 767px) {
+    .collection h2 {
+        margin-bottom: 24px;
+    }
+
+    .studio-card {
+        flex-basis: 86%;
+    }
+
+    .studio-name {
+        margin-top: 12px;
+        font-size: 20px;
+    }
+
+    .scroll-link {
+        margin-top: 24px;
+    }
+}
