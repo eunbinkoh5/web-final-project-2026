@@ -8,6 +8,9 @@ const nameInput = document.querySelector('#name');
 const emailInput = document.querySelector('#email');
 const messageInput = document.querySelector('#message');
 
+// 선택 입력 요소
+const serviceInput = document.querySelector('#service');
+
 // 입력 필드 영역
 const nameField = document.querySelector('#name-field');
 const emailField = document.querySelector('#email-field');
@@ -56,6 +59,11 @@ function validateForm() {
     // 모든 입력값이 유효하면 성공 모달 표시
     if (isValid === true) {
         openModal();
+
+        nameInput.value = '';
+        emailInput.value = '';
+        serviceInput.value = '';
+        messageInput.value = '';
     }
 }
 
