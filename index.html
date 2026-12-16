@@ -7,20 +7,45 @@
     <title>마주한칸</title>
     <!-- CSS, 이미지 -->
     <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/svg+xml" href="images/brand/favicon.svg">
     <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
     <script src="js/main.js" defer></script>
+    <script src="js/slider.js" defer></script>
 </head>
 <body>
     <header class="header header--home">
         <!-- 01. 히어로 -->
         <section class="hero" id="home">
-            <div class="hero-image">
-                <img
-                    src="images/hero/solo-room.webp"
-                    alt="은은한 블루 조명과 방송 장비를 갖춘 개인 스트리밍 공간"
-                >
+            <div class="hero-image swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img
+                            src="images/hero/solo-room.webp"
+                            alt="은은한 블루 조명과 방송 장비를 갖춘 개인 스트리밍 공간"
+                        >
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img
+                            src="images/hero/talk-room.webp"
+                            alt="밝은 조명과 두 좌석이 배치된 인터뷰 공간"
+                        >
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img
+                            src="images/hero/creative-room.webp"
+                            alt="붉은 계열 조명과 다양한 촬영 장비를 갖춘 콘텐츠 제작 공간"
+                        >
+                    </div>
+                </div>
+
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-pagination"></div>
             </div>
 
             <div class="hero-brand">
@@ -120,11 +145,31 @@
         <!-- 03. Solo Room -->
         <section class="studio" id="solo-room">
             <div class="container studio-inner">
-                <div class="studio-visual">
-                    <img
-                        src="images/studios/solo-room-01.webp"
-                        alt="방송용 데스크와 모니터, 녹음 장비 및 휴식 공간이 배치된 Solo Room의 3D 모형"
-                    >
+                <div class="studio-visual swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/solo-room-01.webp"
+                                alt="Solo Room의 방송 데스크와 녹음 장비를 보여주는 사선 시점"
+                            >
+                        </div>
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/solo-room-02.webp"
+                                alt="Solo Room을 다른 방향에서 바라본 3D 모형"
+                            >
+                        </div>
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/solo-room-03.webp"
+                                alt="Solo Room의 전체 공간 배치를 보여주는 상단 시점"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-pagination"></div>
                 </div>
 
                 <div class="studio-content">
@@ -140,11 +185,31 @@
         <!-- 04. Talk Room -->
         <section class="studio studio--reverse" id="talk-room">
             <div class="container studio-inner">
-                <div class="studio-visual">
-                    <img
-                        src="images/studios/talk-room-01.webp"
-                        alt="두 좌석과 원형 테이블, 마이크 및 촬영 장비가 배치된 Talk Room의 3D 모형"
-                    >
+                <div class="studio-visual swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/talk-room-01.webp"
+                                alt="Talk Room의 좌석과 테이블, 마이크를 보여주는 사선 시점"
+                            >
+                        </div>
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/talk-room-02.webp"
+                                alt="Talk Room을 다른 방향에서 바라본 3D 모형"
+                            >
+                        </div>
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/talk-room-03.webp"
+                                alt="Talk Room의 전체 공간 배치를 보여주는 상단 시점"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-pagination"></div>
                 </div>
 
                 <div class="studio-content">
@@ -160,11 +225,31 @@
         <!-- 05. Creative Room -->
         <section class="studio" id="creative-room">
             <div class="container studio-inner">
-                <div class="studio-visual">
-                    <img
-                        src="images/studios/creative-room-01.webp"
-                        alt="편집 데스크와 소파, 다양한 조명 및 촬영 장비가 배치된 Creative Room의 3D 모형"
-                    >
+                <div class="studio-visual swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/creative-room-01.webp"
+                                alt="Creative Room의 편집 공간과 촬영 장비를 보여주는 사선 시점"
+                            >
+                        </div>
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/creative-room-02.webp"
+                                alt="Creative Room을 다른 방향에서 바라본 3D 모형"
+                            >
+                        </div>
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/creative-room-03.webp"
+                                alt="Creative Room의 전체 공간 배치를 보여주는 상단 시점"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-pagination"></div>
                 </div>
 
                 <div class="studio-content">
