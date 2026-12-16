@@ -407,6 +407,7 @@ body.dark .logo-dark {
 
 /* 다크모드 전환 버튼 */
 .theme-btn {
+    width: 96px;
     background-color: var(--text);
     color: var(--bg);
     border-color: var(--text);
@@ -575,7 +576,6 @@ body.dark .logo-dark {
 /* 9. 메인 페이지 콘텐츠 스타일 */
 
 /* 9-1. 공간 미리보기 (Studio Collection) */
-
 .main > .collection {
     padding: 40px 0;
 }
