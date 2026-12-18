@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="크리에이터를 위한 촬영·녹음 공간 대여 및 맞춤 세트 제작 서비스">
+    <title>마주한칸</title>
+    <!-- CSS, 이미지 -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="images/brand/favicon.svg">
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/slider.js" defer></script>
+</head>
+<body>
+    <header class="header header--home">
+        <!-- 01. 히어로 -->
+        <section class="hero" id="home">
+            <div class="hero-image swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img
+                            src="images/hero/solo-room.webp"
+                            alt="은은한 블루 조명과 방송 장비를 갖춘 개인 스트리밍 공간"
+                        >
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img
+                            src="images/hero/talk-room.webp"
+                            alt="밝은 조명과 두 좌석이 배치된 인터뷰 공간"
+                        >
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img
+                            src="images/hero/creative-room.webp"
+                            alt="붉은 계열 조명과 다양한 촬영 장비를 갖춘 콘텐츠 제작 공간"
+                        >
+                    </div>
+                </div>
+
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+
+            <div class="hero-brand">
+                <h1>
+                    <a href="index.html" class="logo">
+                        <img
+                            src="images/brand/logo-dark.svg"
+                            alt="마주한칸"
+                        >
+                    </a>
+                </h1>
+            </div>
+
+            <div class="hero-content">
+                <p>당신의 이야기가 공간을 만나는 순간</p>
+                <p class="hero-description">
+                    크리에이터를 위한 촬영·녹음 공간 대여 및 맞춤 세트 제작 서비스
+                </p>
+            </div>
+            <a href="#spaces" class="hero-scroll" aria-label="공간 목록으로 이동"></a>
+        </section>
+
+        <!-- 공통 헤더 및 GNB -->
+        <div class="header-bar">
+            <div class="container header-inner">
+                <a href="index.html" class="logo">
+                    <img
+                        src="images/brand/logo-light.svg"
+                        class="logo-light"
+                        alt="마주한칸"
+                    >
+                    <img
+                        src="images/brand/logo-dark.svg"
+                        class="logo-dark"
+                        alt="마주한칸"
+                    >
+                </a>
+                <nav class="gnb" id="gnb" aria-label="주 메뉴">
+                    <ul class="nav-list">
+                        <li><a href="index.html">홈</a></li>
+                        <li><a href="#spaces">공간</a></li>
+                        <li><a href="#custom">맞춤 세트</a></li>
+                        <li><a href="contact.html">문의하기</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button type="button" class="theme-btn">다크모드</button>
+                    <button type="button" class="menu-btn" aria-label="메뉴" aria-controls="gnb">☰</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- 02. 공간 목록 -->
+        <section class="collection" id="spaces">
+            <div class="container">
+                <h2>이야기에 맞는 공간</h2>
+
+                <ul class="studio-list">
+                    <li class="studio-card">
+                        <a href="#solo-room">
+                            <img
+                                src="images/thumbnails/solo-room.webp"
+                                class="studio-thumb"
+                                alt="은은한 블루 조명과 개인 방송 장비를 갖춘 스튜디오"
+                            >
+                            <span class="studio-name">Solo Room</span>
+                        </a>
+                    </li>
+
+                    <li class="studio-card">
+                        <a href="#talk-room">
+                            <img
+                                src="images/thumbnails/talk-room.webp"
+                                class="studio-thumb"
+                                alt="밝은 조명 아래 두 좌석과 마이크가 배치된 인터뷰 스튜디오"
+                            >
+                            <span class="studio-name">Talk Room</span>
+                        </a>
+                    </li>
+
+                    <li class="studio-card">
+                        <a href="#creative-room">
+                            <img
+                                src="images/thumbnails/creative-room.webp"
+                                class="studio-thumb"
+                                alt="은은한 붉은 조명과 다양한 촬영 및 편집 장비를 갖춘 스튜디오"
+                            >
+                            <span class="studio-name">Creative Room</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <a href="#solo-room" class="scroll-link" aria-label="Solo Room 상세 보기"></a>
+            </div>
+        </section>
+
+        <!-- 03. Solo Room -->
+        <section class="studio" id="solo-room">
+            <div class="container studio-inner">
+                <div class="studio-visual swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/solo-room-01.webp"
+                                alt="Solo Room의 방송 데스크와 녹음 장비를 보여주는 사선 시점"
+                            >
+                        </div>
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/solo-room-02.webp"
+                                alt="Solo Room을 다른 방향에서 바라본 3D 모형"
+                            >
+                        </div>
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/solo-room-03.webp"
+                                alt="Solo Room의 전체 공간 배치를 보여주는 상단 시점"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+
+                <div class="studio-content">
+                    <h2>Solo Room</h2>
+                    <p>혼자만의 이야기에 집중할 수 있는 공간.</p>
+                    <p>
+                        개인 영상 촬영과 방송, 음성 녹음을 위한 집중형 스튜디오입니다. 콘텐츠 제작에 필요한 촬영 환경을 한 공간에서 구성할 수 있습니다.
+                    </p>
+                </div>
+            </div>
+
+            <a href="#talk-room" class="scroll-link" aria-label="Talk Room으로 이동"></a>
+        </section>
+
+        <!-- 04. Talk Room -->
+        <section class="studio studio--reverse" id="talk-room">
+            <div class="container studio-inner">
+                <div class="studio-visual swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/talk-room-01.webp"
+                                alt="Talk Room의 좌석과 테이블, 마이크를 보여주는 사선 시점"
+                            >
+                        </div>
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/talk-room-02.webp"
+                                alt="Talk Room을 다른 방향에서 바라본 3D 모형"
+                            >
+                        </div>
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/talk-room-03.webp"
+                                alt="Talk Room의 전체 공간 배치를 보여주는 상단 시점"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+
+                <div class="studio-content">
+                    <h2>Talk Room</h2>
+                    <p>서로 마주하며 이야기를 나누는 공간.</p>
+                    <p>
+                        인터뷰와 대담, 팟캐스트 제작을 위한 스튜디오입니다. 마주 보는 좌석과 안정적인 촬영 구도를 중심으로 편하게 이야기를 나누어 보세요.
+                    </p>
+                </div>
+            </div>
+
+            <a href="#creative-room" class="scroll-link" aria-label="Creative Room으로 이동"></a>
+        </section>
+
+        <!-- 05. Creative Room -->
+        <section class="studio" id="creative-room">
+            <div class="container studio-inner">
+                <div class="studio-visual swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/creative-room-01.webp"
+                                alt="Creative Room의 편집 공간과 촬영 장비를 보여주는 사선 시점"
+                            >
+                        </div>
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/creative-room-02.webp"
+                                alt="Creative Room을 다른 방향에서 바라본 3D 모형"
+                            >
+                        </div>
+                        <div class="swiper-slide">
+                            <img
+                                src="images/studios/creative-room-03.webp"
+                                alt="Creative Room의 전체 공간 배치를 보여주는 상단 시점"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+
+                <div class="studio-content">
+                    <h2>Creative Room</h2>
+                    <p>새로운 아이디어를 자유롭게 표현하는 공간.</p>
+                    <p>
+                        브랜드 콘텐츠와 다양한 콘셉트의 촬영을 위한 스튜디오입니다. 여러 가구와 배경을 조합하여 콘텐츠에 어울리는 분위기를 연출할 수 있습니다.
+                    </p>
+                </div>
+            </div>
+
+            <a href="#custom" class="scroll-link" aria-label="맞춤 세트 제작으로 이동"></a>
+        </section>
+
+        <!-- 06. 맞춤 세트 제작 -->
+        <section class="custom-set" id="custom">
+            <div class="container">
+                <h2>맞춤 세트 제작</h2>
+
+                <p class="custom-intro">
+                    콘텐츠의 콘셉트에 맞는 공간을 함께 구성합니다.
+                </p>
+
+                <ul class="custom-services">
+                    <li>
+                        <h3>세트 스타일링</h3>
+                        <p>
+                            기존 공간의 가구, 배경, 소품을 조합하여 촬영 목적에 어울리는 분위기를 연출합니다.
+                        </p>
+                    </li>
+
+                    <li>
+                        <h3>맞춤 세트 제작</h3>
+                        <p>
+                            콘텐츠의 기획 방향을 바탕으로 외부 제작 파트너와 함께 새로운 촬영 세트를 구성합니다.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+
+            <a href="#contact" class="scroll-link" aria-label="문의 안내로 이동"></a>
+        </section>
+
+        <!-- 07. 문의하기 -->
+        <section class="contact-cta" id="contact">
+            <div class="container cta-inner">
+                <h2>당신의 다음 이야기를 시작하세요.</h2>
+                <p>마주한칸에서 콘텐츠에 어울리는 공간을 만나보세요.</p>
+                <a href="contact.html" class="btn">문의하기</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img
+                            src="images/brand/logo-light.svg"
+                            class="logo-light"
+                            alt="마주한칸"
+                        >
+                        <img
+                            src="images/brand/logo-dark.svg"
+                            class="logo-dark"
+                            alt="마주한칸"
+                        >
+                    </a>
+                    <p>당신의 이야기가 공간을 만나는 순간</p>
+                </div>
+
+                <div class="footer-info">
+                    <h3>CONTACT</h3>
+                    <p>제주특별자치도 제주시 제주대학로 102 (아라일동)</p>
+                    <p>eunbinkoh5@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 마주한칸. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
